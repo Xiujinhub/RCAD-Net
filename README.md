@@ -1,2 +1,2 @@
 # RCAD-Net
-code and dataset for RCAD-Net
+code and datasets for RCAD-Net
